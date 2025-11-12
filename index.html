@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>EventEase - Home</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>EventEase</h1>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="create.html">Create Event</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="login.html" id="authLink">Login</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="welcome">
+      <h2>Upcoming Events</h2>
+      <div id="events" class="grid"></div>
+    </section>
+  </main>
+
+  <template id="eventCard">
+    <div class="card">
+      <img src="" alt="event image" class="thumb" />
+      <div class="card-body">
+        <h3 class="title"></h3>
+        <p class="when"></p>
+        <p class="where"></p>
+        <div class="actions">
+          <button class="viewBtn">View</button>
+          <button class="bookBtn">Book</button>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

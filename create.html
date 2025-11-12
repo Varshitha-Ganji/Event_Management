@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>EventEase - Create Event</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>EventEase</h1>
+    <nav><a href="index.html">Home</a> <a href="login.html" id="authLink2">Login</a></nav>
+  </header>
+
+  <main class="container">
+    <h2>Create New Event</h2>
+    <form id="createForm" class="stack">
+      <input id="title" placeholder="Event Title" required />
+      <textarea id="description" placeholder="Description" required></textarea>
+      <input id="venue" placeholder="Venue" required />
+      <input id="date" type="date" required />
+      <input id="time" type="time" required />
+      <input id="image" type="file" accept="image/*" />
+      <button type="submit">Create Event</button>
+    </form>
+    <div id="createMsg"></div>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
